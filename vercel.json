@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/mujeresdelegado",
+      "destination": "/index.html"
+    }
+  ]
+}
