@@ -85,6 +85,15 @@ body:not(.entry){background:#f5f0e9;color:#32121e}body:not(.entry) header{displa
 @media(min-width:900px) and (max-height:780px){.portal{padding-top:32px;row-gap:22px}.portal .left{gap:10px}.portal .full-logo{width:clamp(175px,19vw,265px);margin-bottom:3px}.portal .eyebrow{margin-top:5px}.portal h1{font-size:clamp(51px,5vw,78px)}.portal .authcard{padding:28px 34px}.portal .authcard form{margin-top:18px}.portal .footerline{padding-top:12px}}
 @media(max-width:760px){.mobile-shade{display:block;position:fixed;inset:0;background:#16060c99;backdrop-filter:blur(4px);z-index:80;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s,visibility .3s}.campus-shell.open .mobile-shade{opacity:1;visibility:visible;pointer-events:auto}.campus-side{transition:transform .35s cubic-bezier(.22,.8,.25,1)}}
 @media(prefers-reduced-motion:reduce){.celebration{display:none}.side-group,.campus-side,.campus-main #view,.campus-main #view *,.portal *{animation:none!important;transition:none!important}}
+@media(min-width:900px) and (max-height:900px){
+ .campus-side{gap:3px;padding:12px 13px}
+ .side-brand{padding:4px 0 12px}.side-brand img{width:92px;height:56px}.side-brand strong{font-size:12px;letter-spacing:.12em}.side-brand small{font-size:11px}
+ .campus-side button{min-height:33px;padding:6px 9px;font-size:12px;line-height:1.35}
+ .campus-side button:hover,.campus-side button[aria-current=page]{padding:6px 9px}
+ .side-section{padding:8px 9px 3px;font-size:9px}.campus-side .side-section-toggle{min-height:29px;padding:4px 9px;font-size:9px;margin-top:3px}
+ .side-group-inner{gap:2px}.side-number{padding:3px;font-size:10px}.side-icon{font-size:15px}
+ .side-bottom{padding-top:5px}.side-progress{padding:5px 9px;font-size:10px}.side-progress .meter{margin:5px 0}
+}
 </style></head><body class="entry"><header><div class="headerbrand"><img src="/logo-ml-burgundy.png" alt="ML"><span><strong>Mujeres de Legado</strong><br><small>Campus privado</small></span></div><button id="logout" hidden>Cerrar sesión</button></header><main><div id="app"></div><p id="msg" role="status"></p></main><footer>Campus privado de Mujeres de Legado · El progreso se sincroniza con tu cuenta.</footer><script type="module">
 import {createClient} from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/+esm';
 const clean=new URL(location.href);if((clean.hostname==='www.deborahjulio.com'||clean.hostname==='deborahjulio.com')&&(clean.pathname==='/'||clean.pathname==='/index.html'||clean.pathname==='/mujeresdelegado/'))clean.pathname='/mujeresdelegado';for(const k of [...clean.searchParams.keys()])if(k.startsWith('utm_'))clean.searchParams.delete(k);if(clean.href!==location.href)history.replaceState(history.state,'',clean.href);
